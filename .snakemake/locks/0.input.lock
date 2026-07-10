@@ -1,0 +1,8 @@
+outputs/models/pinn_model.pth
+outputs/figures/heatmap_solution.pdf
+outputs/figures/prediction_error.pdf
+outputs/reports/pinn_surface.html
+outputs/hpc_benchmark.json
+outputs/stability_report.json
+outputs/grid_data.npz
+outputs/models/pinn_model.pth

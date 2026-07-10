@@ -1,0 +1,7 @@
+{
+    "solution": "-tanh(c*t - x)",
+    "du_dt": "-c*(1 - tanh(c*t - x)**2)",
+    "du_dx": "1 - tanh(c*t - x)**2",
+    "d2u_dx2": "-2*(tanh(c*t - x)**2 - 1)*tanh(c*t - x)",
+    "residual": "2*nu*(tanh(c*t - x)**2 - 1)*tanh(c*t - x)"
+}

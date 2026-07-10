@@ -1,0 +1,8 @@
+{
+    "condition_number_5": 476607.2502422687,
+    "condition_number_10": 16024413500363.82,
+    "condition_number_15": 3.67568286586649e+17,
+    "perturbation": 265111.15449883643,
+    "residual": 0.0,
+    "validation": true
+}

@@ -1,0 +1,64 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-07-09 14:36:16
+  Workflow ID: 1732958e-9e29-482a-9c0c-3174ea4b9e36
+  Platform: Windows-11-10.0.26200-SP0
+  Host: MSI
+  User: Mohamed
+  Snakemake version: 9.23.1
+  Python version: 3.13.13 | packaged by conda-forge | (main, Apr  8 2026, 01:56:49) [MSC v.1944 64 bit (AMD64)]
+  Command: C:\Users\Mohamed\Desktop\Doctorat\Programmation\phd_integrator_project\.venv\Scripts\snakemake --cores all
+  Snakefile: C:\Users\Mohamed\Desktop\Doctorat\Programmation\phd_integrator_project\Snakefile
+  Base directory: C:\Users\Mohamed\Desktop\Doctorat\Programmation\phd_integrator_project
+  Run directory: C:\Users\Mohamed\Desktop\Doctorat\Programmation\phd_integrator_project
+  Working directory: C:\Users\Mohamed\Desktop\Doctorat\Programmation\phd_integrator_project
+  Config file(s): []
+  Config MD5: 99914b932bd37a50b983c5e7c90ae93b
+
+Building DAG of jobs...
+Provided cores: 20
+Rules claiming more threads will be scaled down.
+Job stats:
+job                     count
+--------------------  -------
+ingest_and_vectorize        1
+analyze_stability           1
+hpc_acceleration            1
+train_pinn                  1
+generate_plots              1
+all                         1
+total                       6
+
+Select jobs to execute...
+Execute 1 jobs...
+[Thu Jul  9 14:36:16 2026]
+localrule ingest_and_vectorize:
+    input: outputs/symbolic_complete.txt
+    output: outputs/vectorization_complete.txt
+    jobid: 4
+    reason: Missing output files: outputs/vectorization_complete.txt; Updated input files: outputs/symbolic_complete.txt
+    resources: tmpdir=C:\Users\Mohamed\AppData\Local\Temp
+Waiting at most 5 seconds for missing files:
+outputs/vectorization_complete.txt (missing locally)
+MissingOutputException in rule ingest_and_vectorize in file "C:\Users\Mohamed\Desktop\Doctorat\Programmation\phd_integrator_project\Snakefile", line 34:
+Job 4  completed successfully, but some output files are missing. Missing files after 5 seconds. This might be due to filesystem latency. If that is the case, consider to increase the wait time with --latency-wait:
+outputs/vectorization_complete.txt (missing locally, parent dir contents: figures, grid_data.npz, reports, symbolic.ok, symbolic_complete.txt)
+Shutting down, this might take some time.
+Exiting because a job execution failed. Look below for error messages
+[Thu Jul  9 14:36:22 2026]
+Error in rule ingest_and_vectorize:
+    message: None
+    jobid: 4
+    input: outputs/symbolic_complete.txt
+    output: outputs/vectorization_complete.txt
+    shell:
+        
+        uv run python src/numerical_core.py
+        python -c "from pathlib import Path; Path(r'outputs/vectorization_complete.txt').write_text('Module 4 terminé')"
+        
+        (command exited with non-zero exit code)
+Complete log(s): C:\Users\Mohamed\Desktop\Doctorat\Programmation\phd_integrator_project\.snakemake\log\2026-07-09T143616.059919.snakemake.log
+WorkflowError:
+At least one job did not complete successfully.
